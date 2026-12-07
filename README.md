@@ -1,7 +1,6 @@
 ### Hi, I am Tolga Ay!
 
-:mortar_board:I am studying Electrical-Electronics Engineering
+:mortar_board:Electrical-Electronics Engineer with experience in Quality Systems
 
-:white_check_mark: Also, studying AI, Machine Learning, Data Science, Deep Learning, Databases and Web Development.
+:white_check_mark:Topics: Machine Learning, Data Science, Deep Learning, Databases and Web Development.
 
-:white_check_mark: You can check my works from my Repositories.
